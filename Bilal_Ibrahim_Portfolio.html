@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bilal Ibrahim | Personal Portfolio</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#f4f7fb;color:#18324b}
+nav{background:#10283f;color:white;padding:18px 8%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.brand{font-size:24px;font-weight:800}.brand span,h1 span{color:#27c5f4}
+nav ul{display:flex;gap:22px;list-style:none}nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:#27c5f4}.menu{display:none;background:none;color:white;border:1px solid #668096;padding:6px 10px;border-radius:5px}
+.hero{min-height:75vh;padding:70px 10%;display:flex;align-items:center;background:linear-gradient(130deg,#10283f,#21658a);color:white}
+.hero-content{max-width:650px}.tag{letter-spacing:3px;color:#5dd8ff;font-size:12px;font-weight:bold}
+h1{font-size:clamp(34px,6vw,52px);margin:18px 0 12px}.hero h2{font-size:21px;color:#c9e9f7}
+.hero p{line-height:1.8;color:#d8e8f0;margin:18px 0 25px}
+.btn{display:inline-block;background:#27c5f4;color:#10283f;padding:12px 19px;border-radius:6px;text-decoration:none;font-weight:bold;font-size:14px;border:1px solid #27c5f4;margin:4px;cursor:pointer}
+.btn.secondary{background:transparent;color:white;border-color:#b8d8e8}
+section.content{padding:65px 9%;text-align:center}section.content h2{font-size:29px;margin-bottom:24px}
+.about{max-width:760px;margin:auto;line-height:1.8;color:#526777}.dark{background:#10283f;color:white}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;max-width:800px;margin:auto}
+.card{background:white;color:#18324b;padding:24px 15px;border-radius:9px;font-weight:bold;box-shadow:0 5px 16px #0001}
+.education{max-width:500px;margin:auto;text-align:left;background:white;padding:22px;border-left:4px solid #27c5f4;border-radius:7px;line-height:1.8;box-shadow:0 5px 16px #0001}
+.contact{line-height:2.5}.contact a{color:#17658a;text-decoration:none}
+footer{text-align:center;background:#091b2b;color:#d3e4ee;padding:20px;font-size:13px}
+@media(max-width:650px){nav ul{display:none;width:100%;padding-top:18px;flex-direction:column}nav ul.open{display:flex}.menu{display:block}.hero{padding:55px 7%}section.content{padding:48px 7%}}
+@media print{nav,.actions,footer{display:none!important}.hero{min-height:auto;padding:30px;color:#18324b;background:white}.hero p{color:#333}section.content{padding:20px}.dark{background:white;color:#18324b}.card,.education{border:1px solid #ddd;box-shadow:none}}
+</style></head>
+<body>
+<nav><div class="brand">Bilal<span>.</span></div><button class="menu" id="menuBtn" aria-label="Toggle navigation">☰</button>
+<ul id="navLinks"><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+<header class="hero" id="home"><div class="hero-content"><div class="tag">WELCOME TO MY PORTFOLIO</div>
+<h1>Hi, I'm <span>Bilal Ibrahim</span></h1><h2>Mechanical Engineering Student</h2>
+<p>A motivated Diploma in Mechanical Engineering student passionate about technology, design and innovation. Seeking job and internship opportunities to develop practical skills and gain industrial experience.</p>
+<div class="actions"><a class="btn" href="mailto:bilalibrahimpvt@gmail.com">Contact Me</a><button class="btn secondary" onclick="window.print()">Print / Save CV</button></div></div></header>
+<section class="content" id="about"><h2>About Me</h2><p class="about">I am Bilal Ibrahim, a Diploma in Mechanical Engineering student at SSM. I am a fresher looking for job and internship opportunities to improve my technical knowledge, gain practical experience and contribute positively to a team.</p></section>
+<section class="content dark" id="skills"><h2>My Skills</h2><div class="cards"><div class="card">⚙️<br><br>AutoCAD</div><div class="card">🔧<br><br>Mechanical Engineering</div><div class="card">💻<br><br>MS Office</div><div class="card">📐<br><br>Technical Drawing</div></div></section>
+<section class="content" id="education"><h2>Education</h2><div class="education"><h3>Diploma in Mechanical Engineering</h3><p>SSM</p><p><strong>Expected Completion:</strong> 2027</p></div></section>
+<section class="content dark"><h2>Languages</h2><div class="cards"><div class="card">English</div><div class="card">Malayalam</div></div></section>
+<section class="content" id="contact"><h2>Get In Touch</h2><div class="contact"><p>☎ <a href="tel:9539370006">9539370006</a></p><p>✉ <a href="mailto:bilalibrahimpvt@gmail.com">bilalibrahimpvt@gmail.com</a></p><p>⌖ Kerala, India</p></div></section>
+<footer>© 2026 Bilal Ibrahim | Personal Portfolio</footer>
+<script>
+const menuBtn=document.getElementById('menuBtn'),navLinks=document.getElementById('navLinks');
+menuBtn.addEventListener('click',()=>navLinks.classList.toggle('open'));
+document.querySelectorAll('#navLinks a').forEach(link=>link.addEventListener('click',()=>navLinks.classList.remove('open')));
+</script></body></html>
